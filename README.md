@@ -123,11 +123,11 @@ That line is for Claude Code. Then run `/mcp` and sign in.
 
 ## Public repositories
 
-The SDKs, the plugins and the Shopify app are open source under the MIT license. The desktop app is closed source; its repository holds the downloads.
+Everything in these repositories is under the MIT license. One exception: the desktop app itself is closed source, and its [EULA](https://github.com/serebano/busymate-ai-desktop/blob/main/EULA.md) applies to the downloads.
 
 | Repository | What it is | License |
 |---|---|---|
-| [busymate-ai](https://github.com/serebano/busymate-ai) | This repository: product information, issues and discussions | None |
+| [busymate-ai](https://github.com/serebano/busymate-ai) | This repository: product information, issues and discussions | MIT |
 | [busymate-ai-sdk-web](https://github.com/serebano/busymate-ai-sdk-web) | Web SDK: the chat as a launcher, a panel or inline | MIT |
 | [busymate-ai-sdk-ios](https://github.com/serebano/busymate-ai-sdk-ios) | Swift package for iOS apps | MIT |
 | [busymate-ai-sdk-android](https://github.com/serebano/busymate-ai-sdk-android) | Android library, with optional Compose components | MIT |
@@ -140,7 +140,7 @@ The SDKs, the plugins and the Shopify app are open source under the MIT license.
 | [busymate-ai-connector-shopify](https://github.com/serebano/busymate-ai-connector-shopify) | The Shopify app, and a reference for connecting a platform | MIT |
 | [busymate-ai-plugin-anthropic](https://github.com/serebano/busymate-ai-plugin-anthropic) | Plugin and skills for Claude | MIT |
 | [busymate-ai-plugin-openai](https://github.com/serebano/busymate-ai-plugin-openai) | Plugin package for ChatGPT and Codex | MIT |
-| [busymate-ai-desktop](https://github.com/serebano/busymate-ai-desktop) | Downloads and release notes for the desktop app | [EULA](https://github.com/serebano/busymate-ai-desktop/blob/main/EULA.md) |
+| [busymate-ai-desktop](https://github.com/serebano/busymate-ai-desktop) | Downloads and release notes for the desktop app | MIT for this repository's files, [EULA](https://github.com/serebano/busymate-ai-desktop/blob/main/EULA.md) for the app |
 
 ## Issues, ideas and support
 
